@@ -1,0 +1,25 @@
+# IDEA
+.idea/
+
+# VSCode
+.vscode/
+
+# Java
+target/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar

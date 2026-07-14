@@ -1,0 +1,44 @@
+/*
+ * 文件功能：定义 FlowSync 前端的全局基础样式和主题变量。
+ * 文件联系：main.js 负责引入 main.css，main.css 再引入本文件；
+ * App.vue 和所有 views 页面共享这里的全局盒模型、字体、背景和颜色变量。
+ */
+
+/* FlowSync 的米白、浅绿色和牛油果绿色主题变量。 */
+:root {
+  --flow-bg: #f7f5ec;
+  --flow-surface: #fffdf7;
+  --flow-green-light: #edf4e7;
+  --flow-green-soft: #dfeeda;
+  --flow-green: #79a66b;
+  --flow-green-dark: #355c3b;
+  --flow-text: #4c6650;
+  --flow-muted: #789078;
+  --flow-border: #e1eadb;
+}
+
+/* 统一所有元素的盒模型，避免宽度计算出现额外偏差。 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* 页面全局基础样式：禁止浏览器默认边距影响后台布局。 */
+html,
+body,
+#app {
+  min-height: 100vh;
+}
+
+body {
+  color: var(--flow-text);
+  background: var(--flow-bg);
+  line-height: 1.6;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}

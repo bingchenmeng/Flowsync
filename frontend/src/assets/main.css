@@ -1,0 +1,31 @@
+@import './base.css';
+
+/* 让根节点铺满窗口，避免 Vite 默认样式限制后台布局宽度 */
+#app {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+/* 全局链接使用柔和的牛油果绿 */
+a,
+.green {
+  text-decoration: none;
+  color: #6b9561;
+  transition: 0.2s ease;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: #edf5e8;
+  }
+}
+
+/* 后台系统不需要 Vite 默认的居中网格布局 */
+@media (min-width: 1024px) {
+  body {
+    display: block;
+  }
+}
